@@ -1,5 +1,7 @@
 # my-skills
 
+I fork the project and configuret skill by skill for my own use.
+
 I added these custom skills for my own workflows. You are welcome to download
 them and adapt them to your needs and use cases.
 
@@ -222,3 +224,7 @@ For example:
 mkdir "$HOME/Projects/my-skills/my-skill"
 touch "$HOME/Projects/my-skills/my-skill/SKILL.md"
 ```
+
+## Design e QA
+
+Veja o [índice das 86 skills de design e QA](DESIGN-QA-INDEX.md), incluindo Product Design design-qa e seus recursos de apoio. A origem e a integridade dos arquivos estão em [DESIGN-QA-MANIFEST.json](DESIGN-QA-MANIFEST.json).
