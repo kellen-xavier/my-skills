@@ -13,3 +13,18 @@ __pycache__/
 *.png
 *.jpg
 *.jpeg
+
+# Resources preserved with the design and QA skill snapshot
+.design-qa-backup/
+!/plugins/cache/openai-curated-remote/product-design/0.1.56/assets/logo.png
+!/plugins/cache/openai-curated-remote/product-design/0.1.56/templates/mobile-app/public/assets/android/Keyboard.png
+!/plugins/cache/openai-curated-remote/product-design/0.1.56/templates/mobile-app/public/assets/android/Pixel10.png
+!/plugins/cache/openai-curated-remote/product-design/0.1.56/templates/mobile-app/public/assets/iphone/Bezel.png
+!/plugins/cache/openai-curated-remote/product-design/0.1.56/templates/mobile-app/public/assets/iphone/Keyboard.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/.codex-plugin/assets/composer-icon-dark.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/.codex-plugin/assets/composer-icon.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/.codex-plugin/assets/logo-dark.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/.codex-plugin/assets/logo.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/assets/icon.png
+!/plugins/cache/openai-curated-remote/uiuxdesigner/1.1.0/assets/logo.png
+!/codex/skills/.system/imagegen/assets/imagegen.png
