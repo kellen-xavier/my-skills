@@ -1,0 +1,23 @@
+{
+  "interface": {
+    "displayName": "Documentos Diretos",
+    "shortDescription": "Documentos sem conversa extra",
+    "longDescription": "Cria e revisa documentos com a profundidade, o formato e o tom solicitados. Entrega apenas o documento final ou seu arquivo, preserva os fatos fornecidos e revisa silenciosamente a qualidade do conte\u00fado. N\u00e3o avalia trechos nem explica o processo, salvo quando solicitado.",
+    "developerName": "Jo\u00e3o",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Elabore o documento solicitado seguindo meus requisitos e entregue apenas a vers\u00e3o final.",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  },
+  "name": "documentos-diretos",
+  "version": "1.0.0",
+  "description": "Elabora e revisa documentos completos, fi\u00e9is ao pedido e prontos para uso, sem conversa paralela ou explica\u00e7\u00e3o dos trechos.",
+  "author": {
+    "name": "Jo\u00e3o"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

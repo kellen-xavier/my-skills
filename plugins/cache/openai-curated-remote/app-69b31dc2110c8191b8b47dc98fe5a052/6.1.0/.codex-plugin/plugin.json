@@ -1,0 +1,63 @@
+{
+  "name": "app-69b31dc2110c8191b8b47dc98fe5a052",
+  "version": "6.1.0",
+  "description": "Access, save and share files with Dropbox",
+  "author": {
+    "name": "Dropbox"
+  },
+  "homepage": "https://www.dropbox.com",
+  "license": "Apache-2.0",
+  "keywords": [
+    "dropbox",
+    "files",
+    "storage",
+    "cloud",
+    "cloud storage",
+    "save",
+    "upload",
+    "download",
+    "share",
+    "sharing",
+    "sync",
+    "folder",
+    "folders",
+    "documents",
+    "docs",
+    "content",
+    "links",
+    "permissions",
+    "organize",
+    "search",
+    "retrieve",
+    "manage",
+    "import",
+    "export"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dropbox",
+    "shortDescription": "Find, create, and take action",
+    "longDescription": "The Dropbox plugin brings your files directly into ChatGPT, so you can find and work with Dropbox content in conversation. Save ChatGPT-generated content to Dropbox or create sharing links without switching tools. Your existing Dropbox permissions always apply, and ChatGPT only accesses files available to you.",
+    "developerName": "Dropbox",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.dropbox.com",
+    "privacyPolicyURL": "https://www.dropbox.com/privacy",
+    "supportURL": "https://www.dropbox.com/get_help",
+    "termsOfServiceURL": "https://www.dropbox.com/terms",
+    "defaultPrompt": [
+      "Find and summarize my document",
+      "Save this content to Dropbox",
+      "Create a shareable link for this PDF"
+    ],
+    "brandColor": "#0061FE",
+    "composerIcon": "./assets/composer-icon-light.png",
+    "logo": "./assets/logo-light.png",
+    "screenshots": []
+  },
+  "apps": "./.app.json"
+}

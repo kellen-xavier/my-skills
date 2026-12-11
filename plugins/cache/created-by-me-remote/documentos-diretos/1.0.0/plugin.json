@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "documentos-diretos",
+  "version": "1.0.0",
+  "description": "Elabora e revisa documentos completos, fiéis ao pedido e prontos para uso, sem conversa paralela ou explicação dos trechos.",
+  "author": {
+    "name": "João"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Documentos Diretos",
+        "shortDescription": "Documentos sem conversa extra",
+        "longDescription": "Cria e revisa documentos com a profundidade, o formato e o tom solicitados. Entrega apenas o documento final ou seu arquivo, preserva os fatos fornecidos e revisa silenciosamente a qualidade do conteúdo. Não avalia trechos nem explica o processo, salvo quando solicitado.",
+        "developerName": "João",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Elabore o documento solicitado seguindo meus requisitos e entregue apenas a versão final.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

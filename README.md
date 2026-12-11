@@ -10,17 +10,39 @@ scripts, templates, or assets. Keep the whole directory together: copying only
 
 ## Repository layout
 
+Each skill has exactly one canonical package in this repository. The skill's
+frontmatter `name` is the unique identifier; do not keep mirrors or historical
+versions of the same skill elsewhere in the tree.
+
 | Path | Contents and use |
 | --- | --- |
-| `<skill-name>/` | Personal skills maintained at the repository root. These can be linked into agent skill directories. |
-| `agents/skills/<skill-name>/` | Complete skill bundles imported from agent skill directories. This includes the standalone PDF packages documented below. |
-| `codex/skills/<skill-name>/` | Copies of Codex skill folders kept for reference or installation. |
-| `plugins/cache/<plugin>/...` | Plugin-distributed skills and their companion files. Treat these as plugin bundles; install the owning plugin when a skill depends on its tools or configuration. |
+| `<skill-name>/` | Personal or customized skills maintained at the repository root. |
+| `agents/skills/<skill-name>/` | Standalone imported bundles that are not already represented at the root. |
+| `codex/skills/<skill-name>/` | Codex-specific skills that have no other copy in the repository. |
+| `plugins/cache/<plugin>/<version>/` | Complete plugin bundles; retain one current version and one copy of each skill name. |
+| `SKILLS-COPY-MANIFEST.tsv` | One row per skill, with its sole path, size, and SHA-256. |
 
-Some skills appear in more than one location because this repository contains
-both personal skills and imported snapshots. Choose one source directory for a
-skill when installing it; do not install duplicate copies with the same skill
-name into the same agent.
+When two installed sources provide the same skill, keep one canonical directory.
+Prefer the repository's existing personal version when it contains custom work;
+otherwise keep the current standalone or plugin-owned bundle. Remove stale copies
+and duplicate version snapshots. Plugin-dependent skills remain inside one
+complete owning plugin bundle.
+
+## Installed account snapshot
+
+The account skills are organized in their canonical locations above. The
+November 26, 2026 snapshot includes skills from `~/.codex/skills/`,
+`~/.agents/skills/`, and the installed plugin cache. Only one package per
+frontmatter name is kept. `SKILLS-COPY-MANIFEST.tsv` is the inventory.
+
+Temporary plugin worktrees under `~/.codex/.tmp/` are excluded. Plugin bundles
+are archived for reference; install or update them through their owning plugin
+manager rather than installing isolated nested skill directories. When a plugin
+cache and an independently installed skill share the same frontmatter name, the
+repository keeps one canonical package. The official curated Codex `pdf` skill
+is kept at `codex/skills/pdf/`; its duplicate primary-runtime plugin cache copy
+is omitted from this archive. This does not remove or change the installed plugin
+on this machine.
 
 ## Agent skill directories
 
